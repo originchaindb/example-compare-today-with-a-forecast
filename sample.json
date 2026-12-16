@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Roof",
+    "actual": 48,
+    "forecast": 45
+  },
+  {
+    "id": "Shed",
+    "actual": 18,
+    "forecast": 22
+  },
+  {
+    "id": "Deck",
+    "actual": 12,
+    "forecast": 12
+  }
+]
