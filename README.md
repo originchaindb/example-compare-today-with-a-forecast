@@ -1,6 +1,6 @@
 # Compare today with a forecast
 
-**Solar power** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3003) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#compare-today-with-a-forecast)
+**Solar power** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3003)
 
 **Which array produced less than planned?** A solar team wants to review panels that produced less energy than expected. A single total might hide a shortfall on one building.
 
